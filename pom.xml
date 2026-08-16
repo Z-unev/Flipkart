@@ -1,0 +1,140 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>Flipkart_E2E_Project</groupId>
+  <artifactId>Flipkart_E2E_Project</artifactId>
+  <version>0.0.1-SNAPSHOT</version>
+  
+  <properties>
+    <maven.compiler.source>21</maven.compiler.source>
+    <maven.compiler.target>21</maven.compiler.target>
+</properties>
+  
+  
+  <dependencies>
+
+    <!-- ==================== TESTNG ==================== -->
+
+    <!-- TestNG -->
+    <dependency>
+        <groupId>org.testng</groupId>
+        <artifactId>testng</artifactId>
+        <version>7.12.0</version>
+        <scope>test</scope>
+    </dependency>
+
+    <!-- Allure TestNG -->
+    <dependency>
+        <groupId>io.qameta.allure</groupId>
+        <artifactId>allure-testng</artifactId>
+        <version>2.35.4</version>
+        <scope>test</scope>
+    </dependency>
+      
+    <!-- ==================== CUCUMBER ==================== -->
+
+    <!-- Cucumber Java -->
+    <dependency>
+        <groupId>io.cucumber</groupId>
+        <artifactId>cucumber-java</artifactId>
+        <version>7.34.6</version>
+        <scope>test</scope>
+    </dependency>
+
+    <!-- Cucumber JUnit 4 -->
+    <dependency>
+        <groupId>io.cucumber</groupId>
+        <artifactId>cucumber-junit</artifactId>
+        <version>7.34.6</version>
+        <scope>test</scope>
+    </dependency>
+
+    <!-- Cucumber PicoContainer -->
+    <dependency>
+       <groupId>io.cucumber</groupId>
+       <artifactId>cucumber-picocontainer</artifactId>
+       <version>7.34.6</version>
+       <scope>test</scope>
+    </dependency>
+
+
+    <!-- ==================== EXTENT REPORTS ==================== -->
+
+    <!-- ExtentReports -->
+    <dependency>
+        <groupId>com.aventstack</groupId>
+        <artifactId>extentreports</artifactId>
+        <version>5.1.2</version>
+    </dependency>
+
+    <!-- ExtentReports Cucumber 7 Adapter -->
+    <dependency>
+        <groupId>tech.grasshopper</groupId>
+        <artifactId>extentreports-cucumber7-adapter</artifactId>
+        <version>1.14.0</version>
+        <scope>test</scope>
+    </dependency>
+
+
+    <!-- ==================== ASPECTJ ==================== -->
+
+    <dependency>
+        <groupId>org.aspectj</groupId>
+        <artifactId>aspectjweaver</artifactId>
+        <version>1.9.25.1</version>
+    </dependency>
+
+
+    <!-- ==================== SELENIUM ==================== -->
+
+    <dependency>
+        <groupId>org.seleniumhq.selenium</groupId>
+        <artifactId>selenium-java</artifactId>
+        <version>4.47.0</version>
+    </dependency>
+
+    <!-- WebDriverManager -->
+    <dependency>
+        <groupId>io.github.bonigarcia</groupId>
+        <artifactId>webdrivermanager</artifactId>
+        <version>6.3.4</version>
+    </dependency>
+
+
+    <!-- ==================== EXCEL ==================== -->
+
+    <dependency>
+        <groupId>org.apache.poi</groupId>
+        <artifactId>poi-ooxml</artifactId>
+        <version>5.5.1</version>
+    </dependency>
+
+
+    <!-- ==================== JSON ==================== -->
+
+    <dependency>
+        <groupId>com.google.code.gson</groupId>
+        <artifactId>gson</artifactId>
+        <version>2.14.0</version>
+    </dependency>
+
+
+    <!-- ==================== REST ASSURED ==================== -->
+
+    <dependency>
+        <groupId>io.rest-assured</groupId>
+        <artifactId>rest-assured</artifactId>
+        <version>6.0.1</version>
+        <scope>test</scope>
+    </dependency>
+
+
+    <!-- ==================== APPIUM JAVA CLIENT ==================== -->
+
+    <dependency>
+        <groupId>io.appium</groupId>
+        <artifactId>java-client</artifactId>
+        <version>10.1.1</version>
+    </dependency>
+
+</dependencies>
+</project>
